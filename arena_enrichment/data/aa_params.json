@@ -397,7 +397,7 @@
   "deepseek-v4-pro-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-14",
+    "checked": "2026-11-29",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -626,7 +626,7 @@
   "glm-5.3-flash": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-14",
+    "checked": "2026-11-29",
     "hf_repo": null,
     "total_params_b": null
   },
