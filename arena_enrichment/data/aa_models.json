@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-05T15:00:52.028800+00:00",
-  "model_count": 293,
+  "fetched_at": "2026-12-06T15:00:42.111493+00:00",
+  "model_count": 294,
   "models": {
     "agnes25probeta": {
       "active_params_b": null,
@@ -1493,6 +1493,15 @@
       "context_window": 1048576,
       "is_open_weights": true,
       "name": "Ling-3.2-air",
+      "slug": "",
+      "total_params_b": null
+    },
+    "ling32flash": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Ling 3.2 Flash",
       "slug": "",
       "total_params_b": null
     },
