@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08T17:31:12.999986+00:00",
-  "model_count": 289,
+  "fetched_at": "2026-12-09T19:49:08.527767+00:00",
+  "model_count": 290,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -1865,21 +1865,21 @@
       "slug": "",
       "total_params_b": null
     },
-    "nanbeige413b": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 256000,
-      "is_open_weights": true,
-      "name": "Nanbeige4.1-3B",
-      "slug": "",
-      "total_params_b": null
-    },
     "nanbeige4333b": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 524288,
       "is_open_weights": true,
       "name": "Nanbeige4.3-33B",
+      "slug": "",
+      "total_params_b": null
+    },
+    "nanbeige433b": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 524288,
+      "is_open_weights": true,
+      "name": "Nanbeige4.3-3B",
       "slug": "",
       "total_params_b": null
     },
@@ -2510,6 +2510,15 @@
       "context_window": 1048576,
       "is_open_weights": false,
       "name": "Solar Mini 4",
+      "slug": "",
+      "total_params_b": null
+    },
+    "solarmini45": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 524288,
+      "is_open_weights": false,
+      "name": "Solar Mini 4.5",
       "slug": "",
       "total_params_b": null
     },
