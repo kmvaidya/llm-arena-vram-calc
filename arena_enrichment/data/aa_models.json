@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T19:49:08.527767+00:00",
-  "model_count": 290,
+  "fetched_at": "2026-12-10T21:46:27.076188+00:00",
+  "model_count": 295,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -1604,6 +1604,24 @@
       "slug": "",
       "total_params_b": null
     },
+    "maicode2": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 922000,
+      "is_open_weights": false,
+      "name": "MAI Code 2",
+      "slug": "",
+      "total_params_b": null
+    },
+    "maicode21": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 922000,
+      "is_open_weights": false,
+      "name": "MAI Code 2.1",
+      "slug": "",
+      "total_params_b": null
+    },
     "mercury25": {
       "active_params_b": null,
       "architecture": null,
@@ -1694,12 +1712,48 @@
       "slug": "",
       "total_params_b": null
     },
+    "minimaxm4high": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "MiniMax-M4 (High)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "minimaxm4low": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "MiniMax-M4 (Low)",
+      "slug": "",
+      "total_params_b": null
+    },
     "minimaxm4max": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
       "name": "MiniMax-M4 (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "minimaxm4medium": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "MiniMax-M4 (Medium)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "minimaxm4xhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "MiniMax-M4 (Xhigh)",
       "slug": "",
       "total_params_b": null
     },
@@ -2501,15 +2555,6 @@
       "context_window": 65536,
       "is_open_weights": true,
       "name": "Sarvam 30B (High)",
-      "slug": "",
-      "total_params_b": null
-    },
-    "solarmini4": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1048576,
-      "is_open_weights": false,
-      "name": "Solar Mini 4",
       "slug": "",
       "total_params_b": null
     },
