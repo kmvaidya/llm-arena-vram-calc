@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-10T21:46:27.076188+00:00",
-  "model_count": 295,
+  "fetched_at": "2026-12-11T22:44:05.227336+00:00",
+  "model_count": 300,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -80,6 +80,15 @@
       "context_window": 1048576,
       "is_open_weights": true,
       "name": "Beam 1.0",
+      "slug": "",
+      "total_params_b": null
+    },
+    "beam20prerlcheckpoint": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Beam 2.0 (Pre-RL Checkpoint)",
       "slug": "",
       "total_params_b": null
     },
@@ -830,51 +839,6 @@
       "slug": "",
       "total_params_b": null
     },
-    "gpt62astrahigh": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1000000,
-      "is_open_weights": false,
-      "name": "GPT-6.2 Astra (High)",
-      "slug": "",
-      "total_params_b": null
-    },
-    "gpt62astralow": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1000000,
-      "is_open_weights": false,
-      "name": "GPT-6.2 Astra (Low)",
-      "slug": "",
-      "total_params_b": null
-    },
-    "gpt62astramax": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1000000,
-      "is_open_weights": false,
-      "name": "GPT-6.2 Astra (Max)",
-      "slug": "",
-      "total_params_b": null
-    },
-    "gpt62astramedium": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1000000,
-      "is_open_weights": false,
-      "name": "GPT-6.2 Astra (Medium)",
-      "slug": "",
-      "total_params_b": null
-    },
-    "gpt62astraxhigh": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1000000,
-      "is_open_weights": false,
-      "name": "GPT-6.2 Astra (Xhigh)",
-      "slug": "",
-      "total_params_b": null
-    },
     "gpt62solhigh": {
       "active_params_b": null,
       "architecture": null,
@@ -917,6 +881,60 @@
       "context_window": 1000000,
       "is_open_weights": false,
       "name": "GPT-6.2 Sol (Xhigh)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "gpt63astrahigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "GPT-6.3 Astra (High)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "gpt63astralow": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "GPT-6.3 Astra (Low)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "gpt63astramax": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "GPT-6.3 Astra (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "gpt63astramedium": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "GPT-6.3 Astra (Medium)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "gpt63astrapersistent": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "GPT-6.3 Astra (Persistent)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "gpt63astraxhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "GPT-6.3 Astra (Xhigh)",
       "slug": "",
       "total_params_b": null
     },
@@ -1613,12 +1631,12 @@
       "slug": "",
       "total_params_b": null
     },
-    "maicode21": {
+    "maicode21max": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 922000,
       "is_open_weights": false,
-      "name": "MAI Code 2.1",
+      "name": "MAI Code 2.1 (Max)",
       "slug": "",
       "total_params_b": null
     },
@@ -2483,6 +2501,33 @@
       "context_window": 65536,
       "is_open_weights": true,
       "name": "Qwen3 Omni 30B A3B (Reasoning)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "qwen435ba3bhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 983616,
+      "is_open_weights": true,
+      "name": "Qwen4 35B A3B (High)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "qwen435ba3blow": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 983616,
+      "is_open_weights": true,
+      "name": "Qwen4 35B A3B (Low)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "qwen435ba3bnonreasoning": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 983616,
+      "is_open_weights": true,
+      "name": "Qwen4 35B A3B (Non-reasoning)",
       "slug": "",
       "total_params_b": null
     },
