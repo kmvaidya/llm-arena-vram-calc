@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-11T22:44:05.227336+00:00",
-  "model_count": 300,
+  "fetched_at": "2026-12-12T21:24:52.148317+00:00",
+  "model_count": 301,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -2033,6 +2033,15 @@
       "context_window": 262000,
       "is_open_weights": true,
       "name": "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "nexn3flashpreviewmax": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Nex N3-Flash-Preview (max)",
       "slug": "",
       "total_params_b": null
     },
