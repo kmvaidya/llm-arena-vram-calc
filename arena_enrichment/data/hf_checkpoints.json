@@ -229,7 +229,7 @@
   },
   "mistralai/Mistral-Large-4-1T-A52B": {
     "bytes": 1060554587912,
-    "checked": "2026-11-07"
+    "checked": "2026-12-15"
   },
   "mistralai/Mistral-Large-Instruct-2407": {
     "bytes": 245220233776,
@@ -309,7 +309,7 @@
   },
   "thinkingmachines/Inkling-2-Small": {
     "bytes": 393480084520,
-    "checked": "2026-11-13"
+    "checked": "2026-12-15"
   },
   "thinkingmachines/Inkling-Small": {
     "bytes": 531913022276,

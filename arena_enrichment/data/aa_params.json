@@ -9,14 +9,14 @@
   "command-a-(03-2025)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "command-a-03-2025": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -29,28 +29,28 @@
   "command-r+-(08-2024)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "command-r+-08-2024": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "command-r-(08-2024)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "command-r-08-2024": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-20",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -70,14 +70,14 @@
   "dbrx-instruct": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "dbrx-instruct-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -119,21 +119,21 @@
   "deepseek-v2-5-1210": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "deepseek-v2.5": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "deepseek-v2.5-(1210)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -153,7 +153,7 @@
   "deepseek-v3-(0324)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -188,7 +188,7 @@
   "deepseek-v3-1-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -202,7 +202,7 @@
   "deepseek-v3-2-exp": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -237,7 +237,7 @@
   "deepseek-v3.1-terminus": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -265,21 +265,21 @@
   "deepseek-v3.2": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "deepseek-v3.2-(thinking)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "deepseek-v3.2-exp": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -314,7 +314,7 @@
   "deepseek-v4-1-flash-20260910": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-05",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -397,7 +397,7 @@
   "deepseek-v4-pro-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-29",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -418,7 +418,7 @@
   "deepseek-v4.1-flash-20260910-(max)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -500,14 +500,14 @@
   "glm-4.5-air": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "glm-4.5v": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -521,21 +521,21 @@
   "glm-4.6v": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "glm-4.7": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "glm-4.7-flash": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -626,7 +626,7 @@
   "glm-5.3-flash": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-29",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -668,7 +668,7 @@
   "granite-4.0-h-small": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -743,14 +743,14 @@
   "jamba-1.5-large": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-18",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "jamba-1.5-mini": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -778,14 +778,14 @@
   "kimi-k2-preview-(0711)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "kimi-k2-preview-(0905)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -848,7 +848,7 @@
   "kimi-k3-max": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-02",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -869,7 +869,7 @@
   "ling-flash-2.0": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -917,28 +917,28 @@
   "mimo-v2-flash-(non-thinking)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "mimo-v2-flash-(thinking)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "mimo-v2-flash-non-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "mimo-v2-flash-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -992,7 +992,7 @@
   "minimax-m2-1-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1013,28 +1013,28 @@
   "minimax-m2.1": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-18",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "minimax-m2.1-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "minimax-m2.5": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "minimax-m2.7": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1048,21 +1048,21 @@
   "mistral-large-(2411)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "mistral-large-2-(2407)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "mistral-large-2-2407": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1076,7 +1076,7 @@
   "mistral-large-2411": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1117,14 +1117,14 @@
   "mistral-small-3-2-2506": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "mistral-small-3.2-(2506)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1185,7 +1185,7 @@
   "openchat-3-5-0106": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1198,7 +1198,7 @@
   "openchat-3.5-(0106)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1211,14 +1211,14 @@
   "phi-3-mini-4k-instruct-(june-2024)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "phi-3-mini-4k-instruct-june-2024": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1232,14 +1232,14 @@
   "qwen-max-(0919)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-22",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
   "qwen-max-0919": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1281,7 +1281,7 @@
   "ring-flash-2.0": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-15",
     "hf_repo": null,
     "total_params_b": null
   },
