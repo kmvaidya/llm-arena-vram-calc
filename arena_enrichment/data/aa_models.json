@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T12:12:59.833704+00:00",
-  "model_count": 299,
+  "fetched_at": "2026-12-18T11:51:50.304119+00:00",
+  "model_count": 304,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -314,6 +314,15 @@
       "context_window": 32000,
       "is_open_weights": true,
       "name": "DeepHermes 3 - Mistral 24B Preview (Non-reasoning)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "deepseekv41flash1214high": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
       "slug": "",
       "total_params_b": null
     },
@@ -1199,6 +1208,15 @@
       "slug": "",
       "total_params_b": null
     },
+    "inklinginteraction": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 311000,
+      "is_open_weights": false,
+      "name": "Inkling Interaction",
+      "slug": "",
+      "total_params_b": null
+    },
     "inklingxhigh": {
       "active_params_b": null,
       "architecture": null,
@@ -1367,6 +1385,15 @@
       "context_window": 1000000,
       "is_open_weights": true,
       "name": "Kimi K3.1 Pro",
+      "slug": "",
+      "total_params_b": null
+    },
+    "kimik31prohigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "Kimi K3.1 Pro (High)",
       "slug": "",
       "total_params_b": null
     },
@@ -1781,6 +1808,24 @@
       "context_window": 256000,
       "is_open_weights": true,
       "name": "Ministral 3 8B",
+      "slug": "",
+      "total_params_b": null
+    },
+    "mistral5flashmax": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "Mistral 5 Flash (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "mistral5nanomax": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "Mistral 5 Nano (Max)",
       "slug": "",
       "total_params_b": null
     },
