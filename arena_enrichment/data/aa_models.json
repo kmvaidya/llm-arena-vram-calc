@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T11:51:50.304119+00:00",
-  "model_count": 304,
+  "fetched_at": "2026-12-19T11:20:55.109929+00:00",
+  "model_count": 309,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -611,6 +611,51 @@
       "context_window": 1000000,
       "is_open_weights": false,
       "name": "Gemini 4 Neon (Xhigh)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "geminiheliumhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "Gemini Helium (High)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "geminiheliumlow": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "Gemini Helium (Low)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "geminiheliummedium": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "Gemini Helium (Medium)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "geminiheliumminimal": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "Gemini Helium (Minimal)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "geminiheliumxhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "Gemini Helium (Xhigh)",
       "slug": "",
       "total_params_b": null
     },
@@ -1919,12 +1964,12 @@
       "slug": "",
       "total_params_b": null
     },
-    "museglimmerhigh": {
+    "museglimmer15xhigh": {
       "active_params_b": null,
       "architecture": null,
-      "context_window": 131072,
+      "context_window": 1048576,
       "is_open_weights": true,
-      "name": "Muse Glimmer (High)",
+      "name": "Muse Glimmer 1.5 (Xhigh)",
       "slug": "",
       "total_params_b": null
     },

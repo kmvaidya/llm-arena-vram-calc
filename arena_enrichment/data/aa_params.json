@@ -105,7 +105,7 @@
   "deepseek-r1-0528": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -209,14 +209,14 @@
   "deepseek-v3-2-exp-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
   "deepseek-v3-2-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -230,7 +230,7 @@
   "deepseek-v3.1-(thinking)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -244,7 +244,7 @@
   "deepseek-v3.1-terminus-(thinking)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -286,7 +286,7 @@
   "deepseek-v3.2-exp-(thinking)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -356,14 +356,14 @@
   "deepseek-v4-flash-preview-(high)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
   "deepseek-v4-flash-preview-high": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -404,14 +404,14 @@
   "deepseek-v4-pro-preview-(high)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
   "deepseek-v4-pro-preview-high": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -563,7 +563,7 @@
   "glm-5-2-max": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -584,7 +584,7 @@
   "glm-5-3-max": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -764,7 +764,7 @@
   "kimi-k2-5-instant": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -792,21 +792,21 @@
   "kimi-k2-preview-0711": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
   "kimi-k2-preview-0905": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
   "kimi-k2.5-(instant)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-04",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -951,7 +951,7 @@
   "mimo-v2.5-pro": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -965,7 +965,7 @@
   "mimo-v2.6-pro": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-12",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1104,7 +1104,7 @@
   "mistral-medium-3.5": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-11-30",
+    "checked": "2026-12-19",
     "hf_repo": null,
     "total_params_b": null
   },
