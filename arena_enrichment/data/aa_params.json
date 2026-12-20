@@ -349,7 +349,7 @@
   "deepseek-v4-flash-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-20",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -383,7 +383,7 @@
   "deepseek-v4-pro-(high,-20260813)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-20",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -605,7 +605,7 @@
   "glm-5.2-(max)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -771,7 +771,7 @@
   "kimi-k2-5-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-20",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -958,7 +958,7 @@
   "mimo-v2.6-flash": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-20",
     "hf_repo": null,
     "total_params_b": null
   },
