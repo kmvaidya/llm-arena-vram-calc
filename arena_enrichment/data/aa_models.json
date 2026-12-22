@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T13:58:12.278317+00:00",
-  "model_count": 309,
+  "fetched_at": "2026-12-22T13:18:51.452363+00:00",
+  "model_count": 314,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -191,93 +191,93 @@
       "slug": "",
       "total_params_b": null
     },
-    "claudeopus55high,defaultfallback": {
+    "claudeopus56high,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Opus 5.5 (High, Default Fallback)",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudeopus55low,defaultfallback": {
+    "claudeopus56low,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Opus 5.5 (Low, Default Fallback)",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudeopus55max,defaultfallback": {
+    "claudeopus56max,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Opus 5.5 (Max, Default Fallback)",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudeopus55medium,defaultfallback": {
+    "claudeopus56medium,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Opus 5.5 (Medium, Default Fallback)",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudeopus55xhigh,defaultfallback": {
+    "claudeopus56xhigh,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudesonnet55high,defaultfallback": {
+    "claudesonnet56high,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Sonnet 5.5 (High, Default Fallback)",
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudesonnet55low,defaultfallback": {
+    "claudesonnet56low,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudesonnet55max,defaultfallback": {
+    "claudesonnet56max,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudesonnet55medium,defaultfallback": {
+    "claudesonnet56medium,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
-    "claudesonnet55xhigh,defaultfallback": {
+    "claudesonnet56xhigh,defaultfallback": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": false,
-      "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
       "slug": "",
       "total_params_b": null
     },
@@ -947,6 +947,15 @@
       "slug": "",
       "total_params_b": null
     },
+    "gpt63astramax,defaultsystemprompt": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": false,
+      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "slug": "",
+      "total_params_b": null
+    },
     "gpt63astramedium": {
       "active_params_b": null,
       "architecture": null,
@@ -1424,21 +1433,30 @@
       "slug": "",
       "total_params_b": null
     },
-    "kimik31pro": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1000000,
-      "is_open_weights": true,
-      "name": "Kimi K3.1 Pro",
-      "slug": "",
-      "total_params_b": null
-    },
     "kimik31prohigh": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": true,
       "name": "Kimi K3.1 Pro (High)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "kimik31promax": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "Kimi K3.1 Pro (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "kimik32flash": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Kimi K3.2 Flash",
       "slug": "",
       "total_params_b": null
     },
@@ -1955,12 +1973,30 @@
       "slug": "",
       "total_params_b": null
     },
+    "museember11high": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Muse Ember 1.1 (High)",
+      "slug": "",
+      "total_params_b": null
+    },
     "museember11max": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1048576,
       "is_open_weights": false,
       "name": "Muse Ember 1.1 (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "museember11xhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Muse Ember 1.1 (Xhigh)",
       "slug": "",
       "total_params_b": null
     },
@@ -2735,6 +2771,15 @@
       "context_window": 1000000,
       "is_open_weights": false,
       "name": "Step 5",
+      "slug": "",
+      "total_params_b": null
+    },
+    "subqsavant15": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 4194304,
+      "is_open_weights": false,
+      "name": "SubQ Savant 1.5",
       "slug": "",
       "total_params_b": null
     },
