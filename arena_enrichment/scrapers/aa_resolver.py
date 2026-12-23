@@ -27,7 +27,7 @@ from datetime import UTC, datetime
 from typing import Any, NotRequired, TypedDict
 
 import requests
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Tag
 
 
 class AAEntry(TypedDict):
@@ -231,12 +231,23 @@ def _fetch_single_model(slug: str) -> ModelPage | None:
     return page
 
 
+def _find_spec_table(soup: BeautifulSoup) -> Tag | None:
+    """
+    The Technical Specifications table: the one with a "Context window" row,
+    which every model has.  Its styling classes change with site redesigns.
+    """
+    for label in soup.select("table th[scope=row] span.align-middle"):
+        if label.get_text(strip=True) == "Context window":
+            return label.find_parent("table")
+    return None
+
+
 def _read_page(slug: str) -> ModelPage | None:
     """
     Read a model's AA page: its parameter counts and the Hugging Face
     repository its "Model weights" row links to.
 
-    Uses the <table class="text-sm"> Technical Specifications table.
+    Uses the Technical Specifications table (see _find_spec_table).
     Returns None when the page does not exist; sizes are None when the page
     lists no parameter count.  Raises AAUnavailable when the page could not
     be read, so that a passing outage is not remembered as a model without
@@ -261,8 +272,8 @@ def _read_page(slug: str) -> ModelPage | None:
         return None
 
     soup = BeautifulSoup(resp.text, "lxml")
-    table = soup.select_one("table.text-sm")
-    if not table:
+    table = _find_spec_table(soup)
+    if table is None:
         UNREADABLE_PAGES.add(slug)
         raise AAUnavailable(f"{url}: no specifications table")
 
