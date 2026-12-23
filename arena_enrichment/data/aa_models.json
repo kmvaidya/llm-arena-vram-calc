@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T13:18:51.452363+00:00",
-  "model_count": 314,
+  "fetched_at": "2026-12-23T12:57:48.249602+00:00",
+  "model_count": 313,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -947,15 +947,6 @@
       "slug": "",
       "total_params_b": null
     },
-    "gpt63astramax,defaultsystemprompt": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1000000,
-      "is_open_weights": false,
-      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
-      "slug": "",
-      "total_params_b": null
-    },
     "gpt63astramedium": {
       "active_params_b": null,
       "architecture": null,
@@ -1451,12 +1442,12 @@
       "slug": "",
       "total_params_b": null
     },
-    "kimik32flash": {
+    "kimik32flashmax": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1048576,
       "is_open_weights": false,
-      "name": "Kimi K3.2 Flash",
+      "name": "Kimi K3.2 Flash (Max)",
       "slug": "",
       "total_params_b": null
     },
