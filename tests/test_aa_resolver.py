@@ -225,9 +225,12 @@ class TestExtractModelsFromRsc:
 
 # ── model pages ───────────────────────────────────────────────────────────
 
-def _spec_page(total=None, active=None, weights=None):
-    """An AA model page with the Technical Specifications rows we read."""
-    rows = ""
+def _spec_page(total=None, active=None, weights=None, table_class="text-[13px] w-full"):
+    """An AA model page: the Technical Specifications rows we read, then a comparison table."""
+    rows = (
+        '<tr><th scope="row" class="text-left"><svg></svg>'
+        '<span class="align-middle ml-1">Context window</span></th><td>128k</td></tr>'
+    )
     if total is not None:
         rows += (
             '<tr><th scope="row" class="text-left"><svg></svg>'
@@ -247,7 +250,8 @@ def _spec_page(total=None, active=None, weights=None):
             '<span class="align-middle ml-1">Model weights</span></th>'
             f'<td><a href="{weights}" target="_blank">Hugging Face</a></td></tr>'
         )
-    return f'<html><body><table class="text-sm w-full">{rows}</table></body></html>'
+    comparison = '<table class="w-full text-[13px]"><tr><th>Model Name</th></tr></table>'
+    return f'<html><body><table class="{table_class}">{rows}</table>{comparison}</body></html>'
 
 
 @pytest.fixture
@@ -276,6 +280,13 @@ class TestFetchSingleModel:
             "total_params_b": 1600.0, "active_params_b": 49.0, "architecture": "moe",
             "hf_repo": None,
         }
+
+    @pytest.mark.parametrize("table_class", ["text-sm w-full", "text-[13px] w-full", ""])
+    @patch("scrapers.aa_resolver.requests.get")
+    def test_table_found_whatever_its_styling(self, mock_get, table_class):
+        mock_get.return_value = MagicMock(
+            status_code=200, text=_spec_page("753B", "40B", table_class=table_class))
+        assert _fetch_single_model("glm-5-3")["total_params_b"] == 753.0
 
     @patch("scrapers.aa_resolver.requests.get")
     def test_dense_without_active_row(self, mock_get):
