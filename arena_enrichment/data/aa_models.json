@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T12:57:48.249602+00:00",
+  "fetched_at": "2026-12-24T13:02:56.025525+00:00",
   "model_count": 313,
   "models": {
     "agnes25protheta": {
@@ -771,7 +771,7 @@
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
-      "is_open_weights": false,
+      "is_open_weights": true,
       "name": "GLM-5.4 (High)",
       "slug": "",
       "total_params_b": null
@@ -780,7 +780,7 @@
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
-      "is_open_weights": false,
+      "is_open_weights": true,
       "name": "GLM-5.4 (Low)",
       "slug": "",
       "total_params_b": null
@@ -789,7 +789,7 @@
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
-      "is_open_weights": false,
+      "is_open_weights": true,
       "name": "GLM-5.4 (Max)",
       "slug": "",
       "total_params_b": null

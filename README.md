@@ -4,7 +4,7 @@ Enriches the [Arena.ai](https://arena.ai/leaderboard/text?license=open-source) o
 
 Most LLM leaderboards rank models by quality but ignore deployment constraints. This tool answers: *"What's the best model I can actually run on my hardware?"* by cross-referencing Arena rankings with VRAM requirements across precisions.
 
-> **Last updated:** 2026-12-23 12:57 UTC | **Arena data:** 2026-12-20 | **Models:** 233 | **Resolved:** 215 (92.3%)
+> **Last updated:** 2026-12-24 13:05 UTC | **Arena data:** 2026-12-23 | **Models:** 233 | **Resolved:** 216 (92.7%)
 
 ## Best Model Per Hardware
 
@@ -14,19 +14,19 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 |------|----------|--------|-----------|------|------|------|
 | Consumer GPU | RTX 5060 Ti 16 GB | 16 GiB | 0.448 TB/s | Gemma 3 4B IT (#124, 11 GiB, ~43 tok/s) | Molmo 2 8B (#111, 11 GiB, ~41 tok/s) | Gemma 3 12B IT (#99, 10 GiB, ~47 tok/s) |
 |  | RTX 5080 | 16 GiB | 0.96 TB/s | Gemma 3 4B IT (#124, 11 GiB, ~88 tok/s) | Molmo 2 8B (#111, 11 GiB, ~83 tok/s) | Gemma 3 12B IT (#99, 10 GiB, ~96 tok/s) |
-|  | RTX 3090 | 24 GiB | 0.936 TB/s | Molmo 2 8B (#111, 18 GiB, ~45 tok/s) | Gemma 3 12B IT (#99, 15 GiB, ~56 tok/s) | Gemma 4 26B A4B (#23, 20 GiB, ~180 tok/s) |
-|  | RTX 4090 | 24 GiB | 1.01 TB/s | Molmo 2 8B (#111, 18 GiB, ~48 tok/s) | Gemma 3 12B IT (#99, 15 GiB, ~60 tok/s) | Gemma 4 26B A4B (#23, 20 GiB, ~180 tok/s) |
-|  | RTX 5090 | 32 GiB | 1.79 TB/s | Gemma 3 12B IT (#99, 26 GiB, ~56 tok/s) | Gemma 3 12B IT (#99, 15 GiB, ~100 tok/s) | Gemma 4 31B (#15, 23 GiB, ~72 tok/s) |
-| Unified memory | Mac mini / MacBook Pro, M5 Pro 64 GB | 48 of 64 GiB | 0.307 TB/s | Gemma 3 12B IT (#99, 26 GiB, ~10 tok/s) | Gemma 4 31B (#15, 36 GiB, ~7.4 tok/s) | Gemma 4 31B (#15, 23 GiB, ~13 tok/s) |
+|  | RTX 3090 | 24 GiB | 0.936 TB/s | Molmo 2 8B (#111, 18 GiB, ~45 tok/s) | Gemma 3 12B IT (#99, 15 GiB, ~56 tok/s) | Qwen3.8-27B (#23, 21 GiB, ~44 tok/s) |
+|  | RTX 4090 | 24 GiB | 1.01 TB/s | Molmo 2 8B (#111, 18 GiB, ~48 tok/s) | Gemma 3 12B IT (#99, 15 GiB, ~60 tok/s) | Qwen3.8-27B (#23, 21 GiB, ~47 tok/s) |
+|  | RTX 5090 | 32 GiB | 1.79 TB/s | Inkling 2 Mini (#80, 24 GiB, ~190 tok/s) | Inkling 2 Mini (#80, 24 GiB, ~190 tok/s) | Gemma 4 31B (#15, 23 GiB, ~72 tok/s) |
+| Unified memory | Mac mini / MacBook Pro, M5 Pro 64 GB | 48 of 64 GiB | 0.307 TB/s | Inkling 2 Mini (#80, 24 GiB, ~41 tok/s) | Gemma 4 31B (#15, 36 GiB, ~7.4 tok/s) | Gemma 4 31B (#15, 23 GiB, ~13 tok/s) |
 |  | Ryzen AI Max+ 395, 128 GB | 96 of 128 GiB | 0.256 TB/s | Gemma 4 31B (#15, 63 GiB, ~3.3 tok/s) | Gemma 4 31B (#15, 36 GiB, ~6.2 tok/s) | Gemma 4 31B (#15, 23 GiB, ~11 tok/s) |
 |  | MacBook Pro / Mac Studio, M5 Max 128 GB | 96 of 128 GiB | 0.614 TB/s | Gemma 4 31B (#15, 63 GiB, ~7.9 tok/s) | Gemma 4 31B (#15, 36 GiB, ~15 tok/s) | Gemma 4 31B (#15, 23 GiB, ~26 tok/s) |
 |  | DGX Spark (GB10), 128 GB | 115 of 128 GiB | 0.273 TB/s | Gemma 4 31B (#15, 63 GiB, ~3.5 tok/s) | Gemma 4 31B (#15, 36 GiB, ~6.6 tok/s) | Gemma 4 31B (#15, 23 GiB, ~12 tok/s) |
 |  | Mac Studio, M5 Ultra 256 GB | 192 of 256 GiB | 1.23 TB/s | Gemma 4 31B (#15, 63 GiB, ~16 tok/s) | Gemma 4 31B (#15, 36 GiB, ~29 tok/s) | GLM-5.3-Flash (#6, 184 GiB, ~57 tok/s) |
 |  | Mac Studio, M5 Ultra 512 GB | 384 of 512 GiB | 1.23 TB/s | GLM-5.3-Flash (#6, 311 GiB, ~38 tok/s) | GLM-5.3-Flash (#6, 311 GiB, ~38 tok/s) | GLM-5.3-Flash (#6, 184 GiB, ~57 tok/s) |
-| Workstation | Radeon AI PRO R9700 | 32 GiB | 0.64 TB/s | Gemma 3 12B IT (#99, 26 GiB, ~21 tok/s) | Gemma 3 12B IT (#99, 15 GiB, ~39 tok/s) | Gemma 4 31B (#15, 23 GiB, ~27 tok/s) |
+| Workstation | Radeon AI PRO R9700 | 32 GiB | 0.64 TB/s | Inkling 2 Mini (#80, 24 GiB, ~88 tok/s) | Inkling 2 Mini (#80, 24 GiB, ~88 tok/s) | Gemma 4 31B (#15, 23 GiB, ~27 tok/s) |
 |  | RTX PRO 6000 Blackwell | 96 GiB | 1.79 TB/s | Gemma 4 31B (#15, 63 GiB, ~23 tok/s) | Gemma 4 31B (#15, 36 GiB, ~42 tok/s) | Gemma 4 31B (#15, 23 GiB, ~72 tok/s) |
 |  | DGX Station (GB300) | 252 GiB | 7.1 TB/s | Gemma 4 31B (#15, 63 GiB, ~84 tok/s) | Gemma 4 31B (#15, 36 GiB, ~150 tok/s) | GLM-5.3-Flash (#6, 184 GiB, ~240 tok/s) |
-| Data center GPU | L40S | 48 GiB | 0.864 TB/s | Gemma 3 12B IT (#99, 26 GiB, ~28 tok/s) | Gemma 4 31B (#15, 36 GiB, ~21 tok/s) | Gemma 4 31B (#15, 23 GiB, ~36 tok/s) |
+| Data center GPU | L40S | 48 GiB | 0.864 TB/s | Inkling 2 Mini (#80, 24 GiB, ~110 tok/s) | Gemma 4 31B (#15, 36 GiB, ~21 tok/s) | Gemma 4 31B (#15, 23 GiB, ~36 tok/s) |
 |  | H100 SXM | 80 GiB | 3.35 TB/s | Gemma 4 31B (#15, 63 GiB, ~41 tok/s) | Gemma 4 31B (#15, 36 GiB, ~75 tok/s) | Gemma 4 31B (#15, 23 GiB, ~130 tok/s) |
 |  | A100 80GB SXM | 80 GiB | 2.04 TB/s | Gemma 4 31B (#15, 63 GiB, ~26 tok/s) | Gemma 4 31B (#15, 36 GiB, ~47 tok/s) | Gemma 4 31B (#15, 23 GiB, ~81 tok/s) |
 |  | H100 NVL | 94 GiB | 3.9 TB/s | Gemma 4 31B (#15, 63 GiB, ~48 tok/s) | Gemma 4 31B (#15, 36 GiB, ~87 tok/s) | Gemma 4 31B (#15, 23 GiB, ~140 tok/s) |
@@ -39,14 +39,14 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 |  | B300 | 268 of 288 GiB | 8 TB/s | Gemma 4 31B (#15, 63 GiB, ~94 tok/s) | Gemma 4 31B (#15, 36 GiB, ~160 tok/s) | GLM-5.3-Flash (#6, 184 GiB, ~250 tok/s) |
 |  | MI350X / MI355X | 288 GiB | 8 TB/s | Gemma 4 31B (#15, 63 GiB, ~94 tok/s) | Gemma 4 31B (#15, 36 GiB, ~160 tok/s) | GLM-5.3-Flash (#6, 184 GiB, ~250 tok/s) |
 | 8-GPU server | 8x L40S | 384 GiB | 8 × 0.864 TB/s | GLM-5.3-Flash (#6, 322 GiB) | GLM-5.3-Flash (#6, 322 GiB) | GLM-5.3-Flash (#6, 195 GiB) |
-|  | 8x H100 SXM | 640 GiB | 8 × 3.35 TB/s | MiMo-V2.6-Pro (#4, 543 GiB, ~110 tok/s) | MiMo-V2.6-Pro (#4, 543 GiB, ~110 tok/s) | GLM-5.3 (Max) (#3, 437 GiB, ~110 tok/s) |
-|  | 8x A100 80GB SXM | 640 GiB | 8 × 2.04 TB/s | MiMo-V2.6-Pro (#4, 543 GiB, ~99 tok/s) | MiMo-V2.6-Pro (#4, 543 GiB, ~99 tok/s) | GLM-5.3 (Max) (#3, 437 GiB, ~99 tok/s) |
-|  | 8x H100 NVL | 752 GiB | 8 × 3.9 TB/s | MiMo-V2.6-Pro (#4, 543 GiB) | MiMo-V2.6-Pro (#4, 543 GiB) | GLM-5.3 (Max) (#3, 437 GiB) |
-|  | 8x RTX PRO 6000 Blackwell Server Edition | 768 GiB | 8 × 1.6 TB/s | GLM-5.3 (Max) (#3, 720 GiB) | GLM-5.3 (Max) (#3, 720 GiB) | GLM-5.3 (Max) (#3, 437 GiB) |
-|  | 8x Gaudi 3 | 1,024 GiB | 8 × 3.7 TB/s | GLM-5.3 (Max) (#3, 720 GiB, ~100 tok/s) | GLM-5.3 (Max) (#3, 720 GiB, ~100 tok/s) | GLM-5.3 (Max) (#3, 437 GiB, ~110 tok/s) |
-|  | 8x H200 SXM | 1,128 GiB | 8 × 4.8 TB/s | GLM-5.3 (Max) (#3, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#3, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#3, 437 GiB, ~110 tok/s) |
-|  | 8x B200 | 1,440 GiB | 8 × 8 TB/s | GLM-5.3 (Max) (#3, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#3, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#3, 437 GiB, ~120 tok/s) |
-|  | 8x MI300X | 1,536 GiB | 8 × 5.3 TB/s | GLM-5.3 (Max) (#3, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#3, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#3, 437 GiB, ~110 tok/s) |
+|  | 8x H100 SXM | 640 GiB | 8 × 3.35 TB/s | MiMo-V2.6-Pro (#4, 543 GiB, ~110 tok/s) | MiMo-V2.6-Pro (#4, 543 GiB, ~110 tok/s) | GLM-5.3 (Max) (#2, 437 GiB, ~110 tok/s) |
+|  | 8x A100 80GB SXM | 640 GiB | 8 × 2.04 TB/s | MiMo-V2.6-Pro (#4, 543 GiB, ~99 tok/s) | MiMo-V2.6-Pro (#4, 543 GiB, ~99 tok/s) | GLM-5.3 (Max) (#2, 437 GiB, ~99 tok/s) |
+|  | 8x H100 NVL | 752 GiB | 8 × 3.9 TB/s | MiMo-V2.6-Pro (#4, 543 GiB) | MiMo-V2.6-Pro (#4, 543 GiB) | GLM-5.3 (Max) (#2, 437 GiB) |
+|  | 8x RTX PRO 6000 Blackwell Server Edition | 768 GiB | 8 × 1.6 TB/s | GLM-5.3 (Max) (#2, 720 GiB) | GLM-5.3 (Max) (#2, 720 GiB) | GLM-5.3 (Max) (#2, 437 GiB) |
+|  | 8x Gaudi 3 | 1,024 GiB | 8 × 3.7 TB/s | GLM-5.3 (Max) (#2, 720 GiB, ~100 tok/s) | GLM-5.3 (Max) (#2, 720 GiB, ~100 tok/s) | GLM-5.3 (Max) (#2, 437 GiB, ~110 tok/s) |
+|  | 8x H200 SXM | 1,128 GiB | 8 × 4.8 TB/s | GLM-5.3 (Max) (#2, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#2, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#2, 437 GiB, ~110 tok/s) |
+|  | 8x B200 | 1,440 GiB | 8 × 8 TB/s | GLM-5.3 (Max) (#2, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#2, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#2, 437 GiB, ~120 tok/s) |
+|  | 8x MI300X | 1,536 GiB | 8 × 5.3 TB/s | GLM-5.3 (Max) (#2, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#2, 720 GiB, ~110 tok/s) | GLM-5.3 (Max) (#2, 437 GiB, ~110 tok/s) |
 |  | 8x Rubin | 2,000 GiB | 8 × 16.2 TB/s | Kimi K3 (Max) (#1, 1,470 GiB, ~120 tok/s) | Kimi K3 (Max) (#1, 1,470 GiB, ~120 tok/s) | Kimi K3 (Max) (#1, 1,470 GiB, ~120 tok/s) |
 |  | 8x MI325X | 2,048 GiB | 8 × 6 TB/s | Kimi K3 (Max) (#1, 1,470 GiB, ~100 tok/s) | Kimi K3 (Max) (#1, 1,470 GiB, ~100 tok/s) | Kimi K3 (Max) (#1, 1,470 GiB, ~100 tok/s) |
 |  | 8x B300 | 2,144 GiB | 8 × 8 TB/s | Kimi K3 (Max) (#1, 1,470 GiB, ~110 tok/s) | Kimi K3 (Max) (#1, 1,470 GiB, ~110 tok/s) | Kimi K3 (Max) (#1, 1,470 GiB, ~110 tok/s) |
@@ -64,8 +64,8 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | Rank | Model | Score | Params (B) | Arch | Release | GiB as released | GiB 8-bit | GiB 4-bit | Fits on | Speed |
 |------|-------|-------|------------|------|---------|-----------------|-----------|-----------|---------|-------|
 | 1 | Kimi K3 (Max) | 1487 | 2800 (104) | MoE | 4-bit | 1,459 | 1,459 | 1,459 | 8x B300 | ~110 tok/s |
-| 2 | Kimi K3.1 Pro (Max) | 1484 | 2800 (104) | MoE | 4-bit | 1,460 | 1,460 | 1,460 | 8x B300 | ~110 tok/s |
-| 3 | GLM-5.3 (Max) | 1482 | 753 (40) | MoE | 8-bit | 709 | 709 | 426 | 8x RTX PRO 6000 Blackwell Server Edition | — |
+| 2 | GLM-5.3 (Max) | 1482 | 753 (40) | MoE | 8-bit | 709 | 709 | 426 | 8x RTX PRO 6000 Blackwell Server Edition | — |
+| 3 | Kimi K3.1 Pro (Max) | 1480 | 2800 (104) | MoE | 4-bit | 1,460 | 1,460 | 1,460 | 8x B300 | ~110 tok/s |
 | 4 | MiMo-V2.6-Pro | 1480 | 1000 (42) | MoE | 4-bit | 533 | 533 | 533 | 8x H100 SXM | ~110 tok/s |
 | 5 | GLM-5.2 (Max) | 1475 | 753 (40) | MoE | 16-bit | 1,409 | 749 | 426 | 8x H200 SXM | ~100 tok/s |
 | 6 | GLM-5.3-Flash | 1474 | 320 (18) | MoE | 8-bit | 311 | 311 | 184 | 8x L40S | — |
@@ -78,20 +78,20 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 13 | Hy3 | 1456 | 299 (21) | MoE | 16-bit | 562 | 301 | 173 | 8x L40S | — |
 | 14 | DeepSeek-V4-Pro Preview (High) | 1454 | 1600 (49) | MoE | 4-bit | 837 | 837 | 837 | 8x H200 SXM | ~110 tok/s |
 | 15 | Gemma 4 31B | 1452 | 31 | Dense | ? | 63.2 | 36.1 | 22.8 | L40S | ~21 tok/s |
-| 16 | MiMo-V2.6-Flash | 1449 | 309 (15) | MoE | 4-bit | 167 | 167 | 167 | B200 | ~280 tok/s |
+| 16 | MiMo-V2.6-Flash | 1450 | 309 (15) | MoE | 4-bit | 167 | 167 | 167 | B200 | ~280 tok/s |
 | 17 | Kimi K2.5 (Thinking) | 1449 | 1000 (32) | MoE | 4-bit | 560 | 560 | 560 | 8x H100 SXM | ~110 tok/s |
-| 18 | Mistral 5 Flash (max) | 1443 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 19 | Inkling | 1442 | 975 (41) | MoE | 16-bit | 1,779 | 968 | 550 | 8x H200 SXM | ~100 tok/s |
+| 18 | Inkling | 1442 | 975 (41) | MoE | 16-bit | 1,779 | 968 | 550 | 8x H200 SXM | ~100 tok/s |
+| 19 | Mistral 5 Flash (max) | 1441 | ? | ? | ? | ? | ? | ? | ? | ? |
 | 20 | GLM-4.7 | 1441 | 357 (32) | MoE | 16-bit | 673 | 358 | 205 | 8x H100 SXM | ~100 tok/s |
 | 21 | Qwen3.5-397B-A17B | 1441 | 397 (17) | MoE | ? | 745 | 397 | 227 | 8x H100 SXM | ~110 tok/s |
-| 22 | DeepSeek-V4-Flash Preview (High) | 1439 | 284 (13) | MoE | 4-bit | 161 | 161 | 161 | B200 | ~300 tok/s |
-| 23 | Gemma 4 26B A4B | 1437 | 26 (4) | MoE | ? | 53.9 | 31.2 | 20.0 | L40S | ~110 tok/s |
-| 24 | Qwen3.8-27B | 1435 | 27 | Dense | ? | 55.8 | 32.2 | 20.6 | L40S | ~24 tok/s |
+| 22 | DeepSeek-V4-Flash Preview (High) | 1438 | 284 (13) | MoE | 4-bit | 161 | 161 | 161 | B200 | ~300 tok/s |
+| 23 | Qwen3.8-27B | 1438 | 27 | Dense | ? | 55.8 | 32.2 | 20.6 | L40S | ~24 tok/s |
+| 24 | Gemma 4 26B A4B | 1437 | 26 (4) | MoE | ? | 53.9 | 31.2 | 20.0 | L40S | ~110 tok/s |
 | 25 | DeepSeek-V4-Flash | 1435 | 284 (13) | MoE | 4-bit | 161 | 161 | 161 | B200 | ~300 tok/s |
 | 26 | Qwen3.8-27B | 1435 | 27 | Dense | ? | 55.8 | 32.2 | 20.6 | L40S | ~24 tok/s |
 | 27 | MiMo-V2.5 | 1434 | 310.8 (15) | MoE | 8-bit | 299 | 299 | 179 | 8x L40S | — |
-| 28 | MiniMax-M3 | 1432 | 428 (23) | MoE | 16-bit | 801 | 428 | 245 | 8x H100 SXM | ~110 tok/s |
-| 29 | Beam 1.0 501B A23B | 1431 | 501 (23) | MoE | ? | 939 | 500 | 285 | 8x H100 SXM | ~110 tok/s |
+| 28 | Beam 1.0 501B A23B | 1432 | 501 (23) | MoE | ? | 939 | 500 | 285 | 8x H100 SXM | ~110 tok/s |
+| 29 | MiniMax-M3 | 1432 | 428 (23) | MoE | 16-bit | 801 | 428 | 245 | 8x H100 SXM | ~110 tok/s |
 | 30 | Kimi K2.5 (Instant) | 1430 | ? | ? | ? | ? | ? | ? | ? | ? |
 | 31 | Kimi K2 Thinking Turbo | 1429 | 1000 (32) | MoE | 4-bit | 559 | 559 | 559 | 8x H100 SXM | ~110 tok/s |
 | 32 | NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4) | 1426 | 550 (55) | MoE | ? | 1,030 | 548 | 313 | 8x H100 SXM | ~90 tok/s |
@@ -99,15 +99,15 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 34 | Muse Glimmer | 1425 | 30 | Dense | 16-bit | 61.0 | 35.1 | 22.3 | L40S | ~21 tok/s |
 | 35 | DeepSeek-V3.2-Exp (Thinking) | 1425 | 685 (37) | MoE | 8-bit | 648 | 648 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
 | 36 | DeepSeek-V3.2 | 1424 | 685 (37) | MoE | 8-bit | 648 | 648 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
-| 37 | Mistral 5 Nano (max) | 1424 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 38 | GLM-4.6 | 1424 | 357 (32) | MoE | 16-bit | 670 | 358 | 205 | 8x H100 SXM | ~100 tok/s |
-| 39 | Mistral Large 4 | 1423 | 1100 (52) | MoE | 8-bit | 993 | 993 | 620 | 8x H200 SXM | ~100 tok/s |
-| 40 | DeepSeek-V3.2 (Thinking) | 1422 | 685 (37) | MoE | 8-bit | 648 | 648 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
-| 41 | Qwen3-235B-A22B-Instruct (2507) | 1422 | 235 (22) | MoE | ? | 443 | 237 | 137 | B300 | ~160 tok/s |
-| 42 | DeepSeek-V3.2-Exp | 1421 | 685 (37) | MoE | 8-bit | 648 | 648 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
-| 43 | DeepSeek-R1 (0528) | 1421 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 44 | Kimi K2 Preview (0905) | 1418 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 45 | Kimi K2 Preview (0711) | 1418 | ? | ? | ? | ? | ? | ? | ? | ? |
+| 37 | GLM-4.6 | 1424 | 357 (32) | MoE | 16-bit | 670 | 358 | 205 | 8x H100 SXM | ~100 tok/s |
+| 38 | Mistral Large 4 | 1423 | 1100 (52) | MoE | 8-bit | 993 | 993 | 620 | 8x H200 SXM | ~100 tok/s |
+| 39 | DeepSeek-V3.2 (Thinking) | 1422 | 685 (37) | MoE | 8-bit | 648 | 648 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
+| 40 | Qwen3-235B-A22B-Instruct (2507) | 1422 | 235 (22) | MoE | ? | 443 | 237 | 137 | B300 | ~160 tok/s |
+| 41 | DeepSeek-V3.2-Exp | 1421 | 685 (37) | MoE | 8-bit | 648 | 648 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
+| 42 | DeepSeek-R1 (0528) | 1421 | ? | ? | ? | ? | ? | ? | ? | ? |
+| 43 | Mistral 5 Nano (max) | 1421 | ? | ? | ? | ? | ? | ? | ? | ? |
+| 44 | Kimi K2 Preview (0711) | 1418 | ? | ? | ? | ? | ? | ? | ? | ? |
+| 45 | Kimi K2 Preview (0905) | 1418 | ? | ? | ? | ? | ? | ? | ? | ? |
 | 46 | DeepSeek-V3.1 | 1417 | 685 (37) | MoE | 8-bit | 647 | 647 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
 | 47 | Qwen3.5-122B-A10B | 1416 | 122 (10) | MoE | ? | 233 | 126 | 73.7 | H200 SXM / NVL | ~190 tok/s |
 | 48 | DeepSeek-V3.1 (Thinking) | 1415 | 685 (37) | MoE | 8-bit | 647 | 647 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
@@ -122,19 +122,19 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 52 | Mistral Large 3 | 1414 | 675 (41) | MoE | 8-bit | 640 | 640 | 383 | 8x RTX PRO 6000 Blackwell Server Edition | — |
 | 53 | DeepSeek-V3.1-Terminus | 1414 | 685 (37) | MoE | 8-bit | 647 | 647 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
 | 54 | Qwen3-VL-235B-A22B-Instruct | 1413 | 235 (22) | MoE | 16-bit | 444 | 237 | 137 | B300 | ~160 tok/s |
-| 55 | Inkling 2 Small | 1411 | 594 (17) | MoE | 4-bit | 372 | 372 | 337 | 8x H100 SXM | ~120 tok/s |
-| 56 | GLM-4.5 | 1410 | 355 (32) | MoE | 16-bit | 673 | 356 | 204 | 8x H100 SXM | ~100 tok/s |
-| 57 | Qwen3.5-27B | 1408 | 27 | Dense | 16-bit | 57.2 | 32.2 | 20.6 | L40S | ~24 tok/s |
-| 58 | Hy3 preview | 1408 | 295 (21) | MoE | 16-bit | 562 | 297 | 170 | 8x L40S | — |
+| 55 | GLM-4.5 | 1410 | 355 (32) | MoE | 16-bit | 673 | 356 | 204 | 8x H100 SXM | ~100 tok/s |
+| 56 | Inkling 2 Small | 1410 | 594 (17) | MoE | 4-bit | 372 | 372 | 337 | 8x H100 SXM | ~120 tok/s |
+| 57 | Hy3 preview | 1408 | 295 (21) | MoE | 16-bit | 562 | 297 | 170 | 8x L40S | — |
+| 58 | Qwen3.5-27B | 1408 | 27 | Dense | 16-bit | 57.2 | 32.2 | 20.6 | L40S | ~24 tok/s |
 | 59 | Inkling-Small | 1405 | 266 (12) | MoE | 16-bit | 501 | 268 | 154 | 8x L40S | — |
-| 60 | Qwen3-235B-A22B (Non-Thinking) | 1402 | 235 (22) | MoE | ? | 443 | 237 | 137 | B300 | ~160 tok/s |
+| 60 | Qwen3-235B-A22B (Non-Thinking) | 1401 | 235 (22) | MoE | ? | 443 | 237 | 137 | B300 | ~160 tok/s |
 | 61 | LongCat-Flash-Chat | 1400 | 560 (27) | MoE | 16-bit | 1,052 | 558 | 318 | 8x H100 SXM | ~100 tok/s |
-| 62 | Qwen3-235B-A22B-Thinking (2507) | 1399 | 235 (22) | MoE | ? | 443 | 237 | 137 | B300 | ~160 tok/s |
+| 62 | Qwen3-235B-A22B-Thinking (2507) | 1400 | 235 (22) | MoE | ? | 443 | 237 | 137 | B300 | ~160 tok/s |
 | 63 | Qwen3-Next-80B-A3B-Instruct | 1398 | 80 (3) | MoE | ? | 155 | 84.5 | 50.2 | RTX PRO 6000 Blackwell | ~220 tok/s |
 | 64 | DeepSeek-R1 | 1398 | 685 (37) | MoE | 8-bit | 647 | 647 | 388 | 8x RTX PRO 6000 Blackwell Server Edition | — |
-| 65 | DeepSeek-V3 (0324) | 1395 | 671 (37) | MoE | 8-bit | 647 | 647 | 380 | 8x RTX PRO 6000 Blackwell Server Edition | — |
+| 65 | DeepSeek-V3 (0324) | 1394 | 671 (37) | MoE | 8-bit | 647 | 647 | 380 | 8x RTX PRO 6000 Blackwell Server Edition | — |
 | 66 | Qwen3-VL-235B-A22B-Thinking | 1394 | 235 (22) | MoE | 16-bit | 444 | 237 | 137 | B300 | ~160 tok/s |
-| 67 | Qwen3.5-35B-A3B | 1394 | 35 (3) | MoE | ? | 70.7 | 40.1 | 25.1 | L40S | ~140 tok/s |
+| 67 | Qwen3.5-35B-A3B | 1393 | 35 (3) | MoE | ? | 70.7 | 40.1 | 25.1 | L40S | ~140 tok/s |
 | 68 | Step-3.5-Flash | 1392 | 199.4 (11) | MoE | 16-bit | 377 | 202 | 117 | B300 | ~240 tok/s |
 | 69 | MiMo-V2-Flash (Non-Thinking) | 1391 | 309 (15) | MoE | 8-bit | 297 | 297 | 178 | 8x L40S | — |
 | 70 | MiniMax-M2.5 | 1390 | 230 (10) | MoE | 8-bit | 220 | 220 | 134 | B300 | ~260 tok/s |
@@ -143,11 +143,11 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 73 | MiniMax-M2.1 Preview | 1384 | 230 (10) | MoE | 8-bit | 220 | 220 | 134 | B300 | ~260 tok/s |
 | 74 | Qwen3-30B-A3B-Instruct (2507) | 1382 | 30 (3) | MoE | ? | 61.4 | 35.1 | 22.3 | L40S | ~140 tok/s |
 | 75 | Trinity Large Preview | 1379 | 398.6 (13) | MoE | 16-bit | 748 | 399 | 228 | 8x H100 SXM | ~110 tok/s |
-| 76 | GLM-4.6V | 1378 | 108 (12) | MoE | 16-bit | 206 | 112 | 65.8 | H200 SXM / NVL | ~170 tok/s |
+| 76 | GLM-4.6V | 1377 | 108 (12) | MoE | 16-bit | 206 | 112 | 65.8 | H200 SXM / NVL | ~170 tok/s |
 | 77 | Qwen3-235B-A22B | 1374 | 235 (22) | MoE | 16-bit | 443 | 237 | 137 | B300 | ~160 tok/s |
 | 78 | GLM-4.5-Air | 1372 | 106 (12) | MoE | 16-bit | 211 | 110 | 64.7 | H200 SXM / NVL | ~170 tok/s |
 | 79 | Qwen3-Next-80B-A3B-Thinking | 1369 | 80 (3) | MoE | ? | 155 | 84.5 | 50.2 | RTX PRO 6000 Blackwell | ~220 tok/s |
-| 80 | Inkling 2 Mini | 1369 | ? | ? | ? | ? | ? | ? | ? | ? |
+| 80 | Inkling 2 Mini | 1368 | 26 (5.4) | MoE | 8-bit | 24.3 | 24.3 | 20.0 | RTX 5090 | ~190 tok/s |
 | 81 | Trinity Large Thinking | 1367 | 398.6 (13) | MoE | 16-bit | 748 | 399 | 228 | 8x H100 SXM | ~110 tok/s |
 | 82 | Gemma 3 27B IT | 1365 | 27 | Dense | ? | 55.8 | 32.2 | 20.6 | L40S | ~24 tok/s |
 | 83 | GLM-4.7-Flash | 1364 | 31.2 (3) | MoE | 16-bit | 63.7 | 36.3 | 22.9 | L40S | ~140 tok/s |
@@ -155,19 +155,19 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 85 | NVIDIA-Nemotron-3-Super-120B-A12B | 1359 | 120 (12) | MoE | ? | 229 | 124 | 72.6 | H200 SXM / NVL | ~170 tok/s |
 | 86 | DeepSeek-V3 | 1358 | 671 (37) | MoE | 8-bit | 647 | 647 | 380 | 8x RTX PRO 6000 Blackwell Server Edition | — |
 | 87 | Mistral Small 3.2 (2506) | 1356 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 88 | INTELLECT-3 | 1356 | 107 (12) | MoE | 16-bit | 205 | 111 | 65.3 | H200 SXM / NVL | ~170 tok/s |
+| 88 | INTELLECT-3 | 1355 | 107 (12) | MoE | 16-bit | 205 | 111 | 65.3 | H200 SXM / NVL | ~170 tok/s |
 | 89 | Command A (03-2025) | 1353 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 90 | GLM-4.5V | 1352 | 108 (12) | MoE | 16-bit | 206 | 112 | 65.8 | H200 SXM / NVL | ~170 tok/s |
-| 91 | gpt-oss-120b | 1351 | 117 (5.1) | MoE | 4-bit | 66.3 | 66.3 | 66.3 | H100 SXM | ~310 tok/s |
+| 90 | gpt-oss-120b | 1351 | 117 (5.1) | MoE | 4-bit | 66.3 | 66.3 | 66.3 | H100 SXM | ~310 tok/s |
+| 91 | GLM-4.5V | 1351 | 108 (12) | MoE | 16-bit | 206 | 112 | 65.8 | H200 SXM / NVL | ~170 tok/s |
 | 92 | NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4) | 1351 | 30 (3) | MoE | ? | 61.4 | 35.1 | 22.3 | L40S | ~140 tok/s |
 | 93 | Step-3 | 1348 | 321 (38) | MoE | 16-bit | 603 | 322 | 185 | 8x L40S | — |
 | 94 | Llama 3.1 Nemotron Ultra 253B v1 | 1347 | 253 | Dense | ? | 477 | 255 | 147 | 8x L40S | — |
 | 95 | Qwen3-32B | 1346 | 32 | Dense | ? | 65.1 | 37.1 | 23.4 | L40S | ~20 tok/s |
 | 96 | MiniMax-M2 | 1343 | 230 (10) | MoE | 8-bit | 220 | 220 | 134 | B300 | ~260 tok/s |
 | 97 | Llama 3.3 Nemotron Super 49B v1.5 | 1343 | 49 | Dense | ? | 96.8 | 53.9 | 32.9 | H100 SXM | ~49 tok/s |
-| 98 | Ling-flash-2.0 | 1343 | 103 (6.1) | MoE | 16-bit | 197 | 107 | 63.1 | H200 SXM / NVL | ~250 tok/s |
+| 98 | Ling-flash-2.0 | 1342 | 103 (6.1) | MoE | 16-bit | 197 | 107 | 63.1 | H200 SXM / NVL | ~250 tok/s |
 | 99 | Gemma 3 12B IT | 1341 | 12 | Dense | ? | 25.9 | 15.3 | 10.2 | RTX 4090 | ~60 tok/s |
-| 100 | Granite 4.2 30B | 1339 | 30 | Dense | ? | 61.4 | 35.1 | 22.3 | L40S | ~21 tok/s |
+| 100 | Granite 4.2 30B | 1338 | 30 | Dense | ? | 61.4 | 35.1 | 22.3 | L40S | ~21 tok/s |
 | 101 | Llama 3.1 405B Instruct (BF16) | 1335 | 405 | Dense | ? | 760 | 405 | 232 | 8x H100 SXM | ~42 tok/s |
 | 102 | QwQ-32B | 1335 | 32 | Dense | ? | 65.1 | 37.1 | 23.4 | L40S | ~20 tok/s |
 | 103 | Llama 3.1 405B Instruct (FP8) | 1333 | 405 | Dense | ? | 760 | 405 | 232 | 8x H100 SXM | ~42 tok/s |
@@ -176,13 +176,13 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 106 | Llama 4 Maverick 17B 128E Instruct | 1327 | 400 (17) | MoE | 16-bit | 754 | 400 | 229 | 8x H100 SXM | ~110 tok/s |
 | 107 | Qwen3-30B-A3B | 1326 | 30 (3) | MoE | ? | 61.4 | 35.1 | 22.3 | L40S | ~140 tok/s |
 | 108 | DeepSeek-V2.5 (1210) | 1323 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 109 | Ring-flash-2.0 | 1322 | 103 (6.1) | MoE | 16-bit | 197 | 107 | 63.1 | H200 SXM / NVL | ~250 tok/s |
+| 109 | Ring-flash-2.0 | 1321 | 103 (6.1) | MoE | 16-bit | 197 | 107 | 63.1 | H200 SXM / NVL | ~250 tok/s |
 | 110 | Llama 4 Scout 17B 16E Instruct | 1321 | 109 (17) | MoE | 16-bit | 208 | 113 | 66.4 | H200 SXM / NVL | ~140 tok/s |
-| 111 | Molmo 2 8B | 1320 | 8 | Dense | ? | 18.4 | 11.4 | 8.0 | RTX 4090 | ~87 tok/s |
-| 112 | Qwen-Max (0919) | 1318 | ? | ? | ? | ? | ? | ? | ? | ? |
-| 113 | Llama 3.3 70B Instruct | 1318 | 70 | Dense | ? | 136 | 74.6 | 44.6 | H100 SXM | ~35 tok/s |
-| 114 | Gemma 3n E4B IT | 1317 | 7.85 | Dense | ? | 18.1 | 11.2 | 7.9 | RTX 4090 | ~88 tok/s |
-| 115 | gpt-oss-20b | 1317 | 21 (3.6) | MoE | 4-bit | 18.3 | 18.3 | 17.2 | RTX 4090 | ~190 tok/s |
+| 111 | Molmo 2 8B | 1321 | 8 | Dense | ? | 18.4 | 11.4 | 8.0 | RTX 4090 | ~87 tok/s |
+| 112 | Llama 3.3 70B Instruct | 1318 | 70 | Dense | ? | 136 | 74.6 | 44.6 | H100 SXM | ~35 tok/s |
+| 113 | Qwen-Max (0919) | 1318 | ? | ? | ? | ? | ? | ? | ? | ? |
+| 114 | gpt-oss-20b | 1317 | 21 (3.6) | MoE | 4-bit | 18.3 | 18.3 | 17.2 | RTX 4090 | ~190 tok/s |
+| 115 | Gemma 3n E4B IT | 1317 | 7.85 | Dense | ? | 18.1 | 11.2 | 7.9 | RTX 4090 | ~88 tok/s |
 | 116 | Mistral Large 2 (2407) | 1314 | ? | ? | ? | ? | ? | ? | ? | ? |
 | 117 | Athene V2 Chat | 1314 | 72 | Dense | ? | 140 | 76.6 | 45.7 | RTX PRO 6000 Blackwell | ~18 tok/s |
 | 118 | NVIDIA-Nemotron-3-Nano-30B-A3B (BF16) | 1313 | 30 (3) | MoE | ? | 61.4 | 35.1 | 22.3 | L40S | ~140 tok/s |
@@ -214,7 +214,7 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 144 | Gemma 2 9B IT | 1267 | 9 | Dense | ? | 20.3 | 12.4 | 8.5 | RTX 4090 | ~78 tok/s |
 | 145 | DeepSeek-Coder-V2 | 1265 | 236 (21) | MoE | 16-bit | 445 | 238 | 137 | B300 | ~170 tok/s |
 | 146 | Qwen2-72B-Instruct | 1262 | 72 | Dense | ? | 140 | 76.6 | 45.7 | RTX PRO 6000 Blackwell | ~18 tok/s |
-| 147 | Command R+ | 1261 | 104 | Dense | ? | 199 | 108 | 63.6 | H200 SXM / NVL | ~34 tok/s |
+| 147 | Command R+ | 1262 | 104 | Dense | ? | 199 | 108 | 63.6 | H200 SXM / NVL | ~34 tok/s |
 | 148 | Phi-4 | 1256 | 14 | Dense | ? | 29.6 | 17.3 | 11.3 | RTX 4090 | ~52 tok/s |
 | 149 | OLMo 2 32B Instruct (0325) | 1251 | 32 | Dense | ? | 65.1 | 37.1 | 23.4 | L40S | ~20 tok/s |
 | 150 | Command R (08-2024) | 1250 | ? | ? | ? | ? | ? | ? | ? | ? |
@@ -228,7 +228,7 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 158 | Aya Expanse 8B | 1223 | 8 | Dense | ? | 18.4 | 11.4 | 8.0 | RTX 4090 | ~87 tok/s |
 | 159 | Llama 3.1 Tulu 3 8B | 1220 | 8 | Dense | ? | 18.4 | 11.4 | 8.0 | RTX 4090 | ~87 tok/s |
 | 160 | Zephyr ORPO 141B A35B v0.1 | 1213 | 141 (35) | MoE | ? | 268 | 145 | 84.3 | B200 | ~120 tok/s |
-| 161 | Yi 1.5 34B Chat | 1212 | 34 | Dense | ? | 68.8 | 39.1 | 24.5 | L40S | ~19 tok/s |
+| 161 | Yi 1.5 34B Chat | 1213 | 34 | Dense | ? | 68.8 | 39.1 | 24.5 | L40S | ~19 tok/s |
 | 162 | Llama 3.1 8B Instruct | 1211 | 8 | Dense | ? | 18.4 | 11.4 | 8.0 | RTX 4090 | ~87 tok/s |
 | 163 | Granite 3.1 8B Instruct | 1208 | 8 | Dense | ? | 18.4 | 11.4 | 8.0 | RTX 4090 | ~87 tok/s |
 | 164 | Qwen1.5-32B-Chat | 1204 | 32 | Dense | ? | 65.1 | 37.1 | 23.4 | L40S | ~20 tok/s |
@@ -243,7 +243,7 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 173 | Yi 34B Chat | 1183 | 34 | Dense | ? | 68.8 | 39.1 | 24.5 | L40S | ~19 tok/s |
 | 174 | Granite 3.0 8B Instruct | 1183 | 8 | Dense | ? | 18.4 | 11.4 | 8.0 | RTX 4090 | ~87 tok/s |
 | 175 | OpenChat 3.5 | 1183 | 7.24 | Dense | ? | 17.0 | 10.6 | 7.5 | RTX 4090 | ~95 tok/s |
-| 176 | OpenChat 3.5 (0106) | 1182 | ? | ? | ? | ? | ? | ? | ? | ? |
+| 176 | OpenChat 3.5 (0106) | 1183 | ? | ? | ? | ? | ? | ? | ? | ? |
 | 177 | Gemma 1.1 7B IT | 1182 | 7 | Dense | ? | 16.5 | 10.4 | 7.4 | RTX 4090 | ~98 tok/s |
 | 178 | Snowflake Arctic Instruct | 1180 | 478.6 (17) | MoE | ? | 897 | 478 | 273 | 8x H100 SXM | ~110 tok/s |
 | 179 | Granite 3.1 2B Instruct | 1179 | 2 | Dense | ? | 7.2 | 5.5 | 4.6 | RTX 4090 | ~280 tok/s |
@@ -261,7 +261,7 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 191 | QwQ-32B-Preview | 1154 | 32 | Dense | ? | 65.1 | 37.1 | 23.4 | L40S | ~20 tok/s |
 | 192 | SOLAR 10.7B Instruct v1.0 | 1152 | 10.7 | Dense | ? | 23.4 | 14.1 | 9.5 | RTX 4090 | ~66 tok/s |
 | 193 | Dolphin 2.2.1 Mistral 7B | 1152 | 7 | Dense | ? | 16.5 | 10.4 | 7.4 | RTX 4090 | ~98 tok/s |
-| 194 | MPT 30B Chat | 1150 | 30 | Dense | ? | 61.4 | 35.1 | 22.3 | L40S | ~21 tok/s |
+| 194 | MPT 30B Chat | 1151 | 30 | Dense | ? | 61.4 | 35.1 | 22.3 | L40S | ~21 tok/s |
 | 195 | WizardLM 13B | 1149 | 13 | Dense | ? | 27.7 | 16.3 | 10.8 | RTX 4090 | ~55 tok/s |
 | 196 | Mistral 7B Instruct v0.2 | 1149 | 7 | Dense | ? | 16.5 | 10.4 | 7.4 | RTX 4090 | ~98 tok/s |
 | 197 | Falcon 180B Chat | 1148 | 180 | Dense | ? | 341 | 183 | 106 | B300 | ~32 tok/s |
@@ -294,7 +294,7 @@ Highest-ranked Arena model that fits each piece of hardware, with its Arena rank
 | 224 | MPT 7B Chat | 1063 | 7 | Dense | ? | 16.5 | 10.4 | 7.4 | RTX 4090 | ~98 tok/s |
 | 225 | ChatGLM3 6B | 1056 | 6 | Dense | ? | 14.7 | 9.4 | 6.9 | RTX 4090 | ~110 tok/s |
 | 226 | RWKV-4 Raven 14B | 1042 | 14 | Dense | ? | 29.6 | 17.3 | 11.3 | RTX 4090 | ~52 tok/s |
-| 227 | ChatGLM2 6B | 1024 | 6 | Dense | ? | 14.7 | 9.4 | 6.9 | RTX 4090 | ~110 tok/s |
+| 227 | ChatGLM2 6B | 1025 | 6 | Dense | ? | 14.7 | 9.4 | 6.9 | RTX 4090 | ~110 tok/s |
 | 228 | OpenAssistant Pythia 12B | 1023 | 12 | Dense | ? | 25.9 | 15.3 | 10.2 | RTX 4090 | ~60 tok/s |
 | 229 | ChatGLM 6B | 996 | 6 | Dense | ? | 14.7 | 9.4 | 6.9 | RTX 4090 | ~110 tok/s |
 | 230 | FastChat-T5 3B | 992 | 3 | Dense | ? | 9.1 | 6.5 | 5.2 | RTX 4090 | ~200 tok/s |
