@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-25T12:55:34.493889+00:00",
-  "model_count": 314,
+  "fetched_at": "2026-12-26T12:15:19.702750+00:00",
+  "model_count": 315,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -1583,6 +1583,15 @@
       "context_window": 1048576,
       "is_open_weights": true,
       "name": "Ling 3.2 Flash",
+      "slug": "",
+      "total_params_b": null
+    },
+    "ling33flash": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": true,
+      "name": "Ling 3.3 Flash",
       "slug": "",
       "total_params_b": null
     },
