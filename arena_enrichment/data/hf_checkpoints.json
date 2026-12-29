@@ -215,6 +215,10 @@
     "bytes": 217283738720,
     "checked": "2026-11-23"
   },
+  "meta-models/Muse-Glimmer-1.5-30B": {
+    "bytes": 59553432752,
+    "checked": "2026-12-29"
+  },
   "meta-models/Muse-Glimmer-30B": {
     "bytes": 59553435272,
     "checked": "2026-12-22"

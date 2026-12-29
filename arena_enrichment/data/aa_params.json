@@ -70,7 +70,7 @@
   "dbrx-instruct": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-29",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -202,7 +202,7 @@
   "deepseek-v3-2-exp": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-29",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -216,7 +216,7 @@
   "deepseek-v3-2-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-19",
+    "checked": "2026-12-29",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -668,7 +668,7 @@
   "granite-4.0-h-small": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-29",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -834,7 +834,7 @@
   "kimi-k3-(max)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-29",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1027,7 +1027,7 @@
   "minimax-m2.1-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-29",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -1190,6 +1190,27 @@
     "checked": "2026-12-24",
     "hf_repo": "meta-models/Muse-Glimmer-30B",
     "total_params_b": 30.0
+  },
+  "muse-glimmer-1-5": {
+    "active_params_b": 30.0,
+    "architecture": "dense",
+    "checked": "2026-12-29",
+    "hf_repo": "meta-models/Muse-Glimmer-1.5-30B",
+    "total_params_b": 30.0
+  },
+  "muse-glimmer-1-5-xhigh": {
+    "active_params_b": null,
+    "architecture": null,
+    "checked": "2026-12-29",
+    "hf_repo": null,
+    "total_params_b": null
+  },
+  "muse-glimmer-1.5-(xhigh)": {
+    "active_params_b": null,
+    "architecture": null,
+    "checked": "2026-12-29",
+    "hf_repo": null,
+    "total_params_b": null
   },
   "nemotron-3-5-lightning": {
     "active_params_b": 3.6,

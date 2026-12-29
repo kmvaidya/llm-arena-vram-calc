@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-28T15:20:06.370201+00:00",
-  "model_count": 315,
+  "fetched_at": "2026-12-29T14:23:15.702574+00:00",
+  "model_count": 320,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -326,12 +326,30 @@
       "slug": "",
       "total_params_b": null
     },
+    "deepseekv41flash1214low": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "DeepSeek V4.1 Flash 1214 (Low)",
+      "slug": "",
+      "total_params_b": null
+    },
     "deepseekv41flash1214max": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": true,
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "deepseekv41flash1214nonreasoning": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
       "slug": "",
       "total_params_b": null
     },
@@ -1451,12 +1469,48 @@
       "slug": "",
       "total_params_b": null
     },
+    "kimik32flashhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Kimi K3.2 Flash (High)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "kimik32flashlow": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Kimi K3.2 Flash (Low)",
+      "slug": "",
+      "total_params_b": null
+    },
     "kimik32flashmax": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 1048576,
       "is_open_weights": false,
       "name": "Kimi K3.2 Flash (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "kimik32flashmedium": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Kimi K3.2 Flash (Medium)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "kimik32flashxhigh": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1048576,
+      "is_open_weights": false,
+      "name": "Kimi K3.2 Flash (Xhigh)",
       "slug": "",
       "total_params_b": null
     },
@@ -1574,15 +1628,6 @@
       "context_window": 1048576,
       "is_open_weights": true,
       "name": "Ling-3.2-air",
-      "slug": "",
-      "total_params_b": null
-    },
-    "ling32flash": {
-      "active_params_b": null,
-      "architecture": null,
-      "context_window": 1048576,
-      "is_open_weights": true,
-      "name": "Ling 3.2 Flash",
       "slug": "",
       "total_params_b": null
     },
