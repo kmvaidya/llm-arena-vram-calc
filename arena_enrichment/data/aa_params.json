@@ -50,7 +50,7 @@
   "command-r-08-2024": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -397,7 +397,7 @@
   "deepseek-v4-pro-preview": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -605,7 +605,7 @@
   "glm-5.2-(max)": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-20",
+    "checked": "2026-12-30",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -626,7 +626,7 @@
   "glm-5.3-flash": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-15",
+    "checked": "2026-12-30",
     "hf_repo": null,
     "total_params_b": null
   },
@@ -778,7 +778,7 @@
   "kimi-k2-5-thinking": {
     "active_params_b": null,
     "architecture": null,
-    "checked": "2026-12-20",
+    "checked": "2026-12-30",
     "hf_repo": null,
     "total_params_b": null
   },

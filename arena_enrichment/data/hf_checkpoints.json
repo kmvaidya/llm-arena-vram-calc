@@ -5,7 +5,7 @@
   },
   "MiniMaxAI/MiniMax-M1-80k": {
     "bytes": 912211851456,
-    "checked": "2026-11-23"
+    "checked": "2026-12-30"
   },
   "MiniMaxAI/MiniMax-M2": {
     "bytes": 230134264792,
@@ -85,7 +85,7 @@
   },
   "XiaomiMiMo/MiMo-V2.5-Pro": {
     "bytes": 1033389872152,
-    "checked": "2026-11-23"
+    "checked": "2026-12-30"
   },
   "XiaomiMiMo/MiMo-V2.6-Flash-RL": {
     "bytes": 172932505264,
@@ -213,7 +213,7 @@
   },
   "meta-llama/Llama-4-Scout-17B-16E-Instruct": {
     "bytes": 217283738720,
-    "checked": "2026-11-23"
+    "checked": "2026-12-30"
   },
   "meta-models/Muse-Glimmer-1.5-30B": {
     "bytes": 59553432752,
@@ -301,7 +301,7 @@
   },
   "tencent/Hy3": {
     "bytes": 597578239288,
-    "checked": "2026-11-23"
+    "checked": "2026-12-30"
   },
   "tencent/Hy3-preview": {
     "bytes": 597578240176,
@@ -369,6 +369,6 @@
   },
   "zai-org/GLM-5.3-Flash": {
     "bytes": 328337455672,
-    "checked": "2026-11-23"
+    "checked": "2026-12-30"
   }
 }
