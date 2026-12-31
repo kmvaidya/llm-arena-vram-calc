@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-30T13:30:25.073591+00:00",
-  "model_count": 320,
+  "fetched_at": "2026-12-31T13:45:39.045018+00:00",
+  "model_count": 321,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -2879,6 +2879,15 @@
       "context_window": 512000,
       "is_open_weights": true,
       "name": "Trinity Large Thinking",
+      "slug": "",
+      "total_params_b": null
+    },
+    "xing41flash": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 1000000,
+      "is_open_weights": true,
+      "name": "Xing4.1-flash",
       "slug": "",
       "total_params_b": null
     }
