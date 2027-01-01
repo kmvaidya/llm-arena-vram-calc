@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T13:45:39.045018+00:00",
-  "model_count": 321,
+  "fetched_at": "2027-01-01T14:20:05.940858+00:00",
+  "model_count": 322,
   "models": {
     "agnes25protheta": {
       "active_params_b": null,
@@ -1172,30 +1172,39 @@
       "slug": "",
       "total_params_b": null
     },
-    "grok47high": {
+    "grok5high": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 500000,
       "is_open_weights": false,
-      "name": "Grok 4.7 (High)",
+      "name": "Grok 5 (High)",
       "slug": "",
       "total_params_b": null
     },
-    "grok47low": {
+    "grok5low": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 500000,
       "is_open_weights": false,
-      "name": "Grok 4.7 (Low)",
+      "name": "Grok 5 (Low)",
       "slug": "",
       "total_params_b": null
     },
-    "grok47xhigh": {
+    "grok5max": {
       "active_params_b": null,
       "architecture": null,
       "context_window": 500000,
       "is_open_weights": false,
-      "name": "Grok 4.7 (Xhigh)",
+      "name": "Grok 5 (Max)",
+      "slug": "",
+      "total_params_b": null
+    },
+    "grok5medium": {
+      "active_params_b": null,
+      "architecture": null,
+      "context_window": 500000,
+      "is_open_weights": false,
+      "name": "Grok 5 (Medium)",
       "slug": "",
       "total_params_b": null
     },
@@ -2887,7 +2896,7 @@
       "architecture": null,
       "context_window": 1000000,
       "is_open_weights": true,
-      "name": "Xing4.1-flash",
+      "name": "Xing4.1-Flash",
       "slug": "",
       "total_params_b": null
     }
