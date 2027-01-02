@@ -4,7 +4,7 @@ Enriches the [Arena.ai](https://arena.ai/leaderboard/text?license=open-source) o
 
 Most LLM leaderboards rank models by quality but ignore deployment constraints. This tool answers: *"What's the best model I can actually run on my hardware?"* by cross-referencing Arena rankings with VRAM requirements across precisions.
 
-> **Last updated:** 2027-01-01 14:20 UTC | **Arena data:** 2026-12-28 | **Models:** 234 | **Resolved:** 217 (92.7%)
+> **Last updated:** 2027-01-02 12:53 UTC | **Arena data:** 2026-12-28 | **Models:** 234 | **Resolved:** 217 (92.7%)
 
 ## Best Model Per Hardware
 
